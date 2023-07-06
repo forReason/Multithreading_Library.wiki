@@ -18,8 +18,6 @@ Asynchronous programming is a programming model that allows CPU execution to con
 
 While both multithreading and asynchronous programming aim to increase application efficiency, they serve different purposes. Multithreading is best for CPU-bound tasks where work can be distributed across multiple CPU cores. Asynchronous programming is better suited for I/O-bound tasks that involve waiting for external resources such as file/disk and Network tasks, where releasing the thread back to the thread pool during waiting periods can improve system efficiency.
 
-they go well hand in hand
-
 ### Important Points
 
 - Both multithreading and async programming can improve application performance but they require careful implementation to avoid potential pitfalls such as race conditions, deadlocks, and resource contention.
