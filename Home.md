@@ -7,6 +7,7 @@ Welcome to our overview of multithreaded and async programming in .NET. This pag
 Multithreading is a technique that allows a program to execute multiple tasks concurrently in a single process. It improves the performance of CPU-bound operations by enabling them to run in parallel, utilizing multiple CPU cores.
 
 In .NET, multithreading is managed by the `System.Threading` namespace, which includes `Thread` and `ThreadPool` classes. Developers can create new threads and control their execution, but managing threads manually requires careful synchronization to avoid issues such as race conditions and deadlocks.
+It is therefore recommended to start a thread by writing a task and using `Task.Run()`
 
 ### Asynchronous Programming
 
